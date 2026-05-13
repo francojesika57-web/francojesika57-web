@@ -1,16 +1,14 @@
-## Hi there 👋
+# ¡Hola! Soy Jesika Franco 👋
 
-<!--
-**francojesika57-web/francojesika57-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soy estudiante de **Análisis y Desarrollo de Software** y **Coordinación de Procesos Logísticos** en el SENA. Me apasiona crear herramientas digitales que optimicen la gestión administrativa y operativa.
 
-Here are some ideas to get you started:
+### 🚀 Mis Proyectos Destacados
+*   **Software de Nómina:** Sistema web para la gestión de pagos y base de datos de empleados utilizando HTML, CSS, JavaScript y SQL.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tecnologías y Herramientas
+*   **Lenguajes:** JavaScript, SQL, HTML5, CSS3.
+*   **Gestión:** Administración de bases de datos y procesos logísticos.
+*   **Idiomas:** Inglés (Nivel A1 en aprendizaje continuo).
+
+### 📫 Contacto
+*   **Ubicación:** Bogotá / Soacha, Colombia.
